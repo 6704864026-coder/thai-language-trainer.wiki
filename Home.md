@@ -1,5 +1,5 @@
 Welcome to the thai-language-trainer wiki!
-Project name: (e.g., Thai Language Trainer)
+Project name: (Thai Language Trainer)
 
 Purpose: Teach basic Thai vocabulary using flashcards.
 
