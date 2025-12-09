@@ -37,9 +37,11 @@ Secure Login Portal: A themed login gateway requiring specific agent credentials
 
 Gamified Dashboard:
 
-Grid Tracking: Visual progress bar showing completed "targets" (cards).
+Progress Tracking: Visual grid showing unlocked "targets" vs. locked ones.
 
-No Repeats: Implements a shuffling algorithm (Fisher-Yates) to ensure the user studies all 44 consonants without repetition in a single session.
+Review System: Users can click on any previously unlocked number in the grid to revisit and study past cards without losing their current progress.
+
+No Repeats: Implements a shuffling algorithm to ensure the user encounters new cards in a random order until the deck is complete.
 
 Interactive Flashcards: 3D-flip animations for revealing answers, including the Thai character, its name, definition, and consonant class (Mid, High, Low).
 
