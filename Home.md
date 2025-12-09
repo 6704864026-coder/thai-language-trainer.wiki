@@ -58,7 +58,7 @@ Bash
 
 java -jar target/spark-hello-1.0-SNAPSHOT-jar-with-dependencies.jar
 
-3. Access Open your browser to: http://localhost:8080/login.html
+3. Access Open your browser to: http://localhost:8080
 
 Username: Alice
 
