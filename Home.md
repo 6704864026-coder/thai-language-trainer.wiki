@@ -1,3 +1,22 @@
+Thai Language Trainer (Class 3-E Edition)
+The Thai Language Trainer is a full-stack web application designed to facilitate the memorization of the 44 Thai Consonants. The primary objective of this project is to create an engaging, gamified platform that addresses the specific challenges of learning the Thai writing system—most notably, the distinction between High, Mid, and Low consonant classes.
+
+Project Scope
+The project was developed over a 10-week schedule, encompassing planning, prototype development, implementation, and testing. It features:
+
+Complete Database: Coverage of all 44 Thai consonants with their phonetic sounds and definitions.
+
+Linguistic Logic: A dedicated system for categorizing and displaying consonant classes (High/Mid/Low).
+
+Modern Web Architecture: Unlike legacy desktop applications, this tool is built as a responsive web application (Java Backend + HTML Frontend), making it accessible via any modern browser.
+
+Core Functionality
+Gamified Progression: Users unlock "targets" in a grid as they progress, with the ability to review previous cards.
+
+Smart Randomization: A server-side algorithm ensures a unique study sequence for every session.
+
+Secure Access: A themed authentication system restricts access to authorized users only.
+
 Technologies Used
 Backend (Server-Side)
 Java: The core programming language, utilizing Object-Oriented Programming (OOP) principles such as Inheritance (extending Flashcard classes) and Encapsulation.
