@@ -13,6 +13,8 @@ Modern Web Architecture: Unlike legacy desktop applications, this tool is built 
 Core Functionality
 Gamified Progression: Users unlock "targets" in a grid as they progress, with the ability to review previous cards.
 
+Mastery Tracking: A "Mark as Learned" function that saves the user's mastered consonants to local storage, highlighting them in gold on the dashboard to visualize long-term retention.
+
 Smart Randomization: A server-side algorithm ensures a unique study sequence for every session.
 
 Secure Access: A themed authentication system restricts access to authorized users only.
